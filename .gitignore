@@ -1,0 +1,12 @@
+# Nix build symlinks
+result
+result-*
+
+# Neovim local runtime artifacts
+nvim/lazy-lock.json
+
+# OS / editor scratch
+.DS_Store
+*.swp
+*.swo
+*~

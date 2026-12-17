@@ -1,0 +1,16 @@
+" Lightweight fallback Vim configuration (Neovim is the primary editor).
+set number
+set relativenumber
+set expandtab
+set shiftwidth=4
+set tabstop=4
+set ignorecase
+set smartcase
+set mouse=a
+syntax on
+filetype plugin indent on
+set hlsearch incsearch scrolloff=5 laststatus=2 backspace=indent,eol,start
+set autoread
+let mapleader = " "
+nnoremap <leader>w :w<CR>
+nnoremap <Esc> :nohlsearch<CR>
